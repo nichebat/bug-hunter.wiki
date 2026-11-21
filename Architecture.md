@@ -1,11 +1,12 @@
 # Architecture and Audio
 
-**Bug Hunter: Junior Dev Edition** is built as a single self-contained HTML file (`index.html`) with embedded CSS and JavaScript, requiring zero external frameworks, bundlers, or build steps.
+**Bug Hunter: Junior Dev Edition** runs directly in the browser with no external build tools or bundlers, pairing `index.html` with a local persistence helper in `storage.js`.
 
 ## File Structure
 
 ```text
 bug-hunter/
-├── index.html   # Complete game markup, retro styling, canvas engine, PR dataset, and audio synthesizer
-├── README.md    # Repository overview, controls, and local setup instructions
+├── index.html   # HUD, modals, shift summary, 2D office canvas, 15 PR scenarios, and Web Audio engine
+├── storage.js   # BugHunterStorage helper for reading, updating, and clearing localStorage stats
+├── README.md    # Repository overview, controls, and setup instructions
 └── LICENSE      # Open-source license
