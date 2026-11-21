@@ -1,12 +1,12 @@
 # Git, Releases, and GitHub Pages
 
-This page documents the workflow used to update `bug-hunter`, publish versioned releases, and host the playable game on GitHub Pages.
+This page documents how to commit changes to `nichebat/bug-hunter`, tag releases, publish GitHub Releases, and host the game on GitHub Pages.
 
-## Updating the Repository from VS Code
+## Committing Changes (Works Offline)
 
-1. Save your changes to `index.html` or `README.md` in VS Code (`Ctrl+S`).
-2. Open the VS Code Terminal (`Ctrl+~`) and stage, commit, and push your changes:
+1. Save your changes in VS Code (`Ctrl+S`), including `index.html` and `storage.js`.
+2. Stage and commit locally in the VS Code terminal (no internet connection required for `git commit` or `git tag`):
    ```powershell
-   git add index.html README.md
-   git commit -m "Describe your update"
-   git push
+   git add index.html storage.js
+   git commit -m "v0.3: add 3 new PRs, HUD best score, and stats reset"
+   git tag v0.3
